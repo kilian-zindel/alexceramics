@@ -29,22 +29,32 @@
     margin: 0;
 }
 
-/* "Book a spot": thin outlined box (the design-v1 version) */
+/* Booking link: plain text, underlined on hover (no box) */
 
 .book-btn {
     display: inline-block;
     margin-top: 8px;
-    padding: 12px 28px;
-    border: 1px solid black;
     color: black;
     text-decoration: none;
     font-size: 18px;
     letter-spacing: 0.4px;
+    text-underline-offset: 5px;
 }
 .book-btn:hover,
 .book-btn:focus-visible {
-    color: var(--accent);
-    border-color: var(--accent);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+}
+
+/* Headings in caps, same font (written in title case in the HTML) */
+
+.workshops h2,
+.workshops h3 {
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+.workshops h2 {
+    font-size: 19px;
 }
 
 /* QUICK FACTS: one row between two hairlines */
@@ -106,7 +116,7 @@
 
 .steps h3 {
     margin: 8px 0 0 0;
-    font-size: 18px;
+    font-size: 15px;
     font-weight: normal;
 }
 
