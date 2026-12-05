@@ -29,37 +29,25 @@
     margin: 0;
 }
 
-/* "Book a spot": thin outlined box (the design-v1 version) */
+/* Booking button: solid black, turns pink on hover */
 
 .book-btn {
     display: inline-block;
     margin-top: 8px;
     padding: 12px 28px;
     border: 1px solid black;
-    color: black;
+    background: black;
+    color: white;
     text-decoration: none;
     font-size: 18px;
     letter-spacing: 0.4px;
+    transition: background-color 0.15s, border-color 0.15s, color 0.15s;
 }
 .book-btn:hover,
 .book-btn:focus-visible {
-    color: var(--accent);
+    background: var(--accent);
     border-color: var(--accent);
-}
-
-/* QUICK FACTS: one row between two hairlines */
-
-.quick-facts {
-    list-style: none;
-    margin: 0;
-    padding: 20px 0;
-    border-top: 1px solid black;
-    border-bottom: 1px solid black;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 8px 24px;
-    font-size: 17px;
+    color: white;
 }
 
 /* SHARED SECTION LAYOUT: heading + content */
@@ -310,13 +298,6 @@
     }
     .teacher-photo {
         width: 160px;
-    }
-
-    .quick-facts {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 10px;
-        padding: 16px 0;
     }
 
     .steps,
