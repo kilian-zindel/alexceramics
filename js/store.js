@@ -116,8 +116,8 @@ function showFallback(message) {
     ig.href = "https://www.instagram.com/ceramics.alex";
     ig.target = "_blank";
     ig.rel = "noopener noreferrer";
-    const mail = el("a", "text-link", "alexkoe2001@gmail.com");
-    mail.href = "mailto:alexkoe2001@gmail.com";
+    const mail = el("a", "text-link", "alex@alexceramics.art");
+    mail.href = "mailto:alex@alexceramics.art";
     p.append(ig, " or email me at ", mail, ".");
     statusEl.classList.remove("loading");
 }

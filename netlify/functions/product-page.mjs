@@ -14,7 +14,7 @@ import {
 } from "../lib/stripe-products.mjs";
 
 const BRAND = "Alex K. Ceramics";
-const EMAIL = "alexkoe2001@gmail.com";
+const EMAIL = "alex@alexceramics.art";
 const SHIPPING_USD = 12;
 const IMAGE_WIDTHS = [600, 900, 1200, 1600];
 const MORE_LIMIT = 3;
