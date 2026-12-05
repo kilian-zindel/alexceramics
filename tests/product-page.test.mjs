@@ -120,7 +120,7 @@ test("sold page: stays up, says Sold, no Buy link, out of stock, suggests availa
     assert.equal(res.status, 200);
     assert.match(html, /<p class="product-sold product-page-sold">Sold<\/p>/);
     assert.match(html, /This one found a home\./);
-    assert.match(html, /mailto:alexkoe2001@gmail\.com/);
+    assert.match(html, /mailto:alex@alexceramics\.art/);
     assert.doesNotMatch(html, /should_not_show/);
     assert.doesNotMatch(html, /product-buy/);
     assert.equal(meta(html, "property", "og:availability"), "out of stock");
